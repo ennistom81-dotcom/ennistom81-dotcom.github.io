@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.ennistom81dotcom.mymeds",
+      "sha256_cert_fingerprints": [
+        "B1:1F:B1:AA:10:DB:68:E2:22:9D:DE:D7:26:F2:CA:F8:6F:AB:C0:4D:DC:20:E1:DD:BE:17:32:8A:C2:05:29:F8"
+      ]
+    }
+  }
+]
